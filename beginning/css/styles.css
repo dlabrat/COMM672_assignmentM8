@@ -149,6 +149,20 @@ body.home {
     vertical-align: middle;
     padding: 10px;
 }
+.container .about img {
+    height: 100px;
+    width:auto;
+    margin: 5px 30px 5px 0px;
+}
+.container .about div {
+    display: flex;
+}
+.container .about {
+    display: grid;
+    gap: 20px;
+    margin: 30px 20px;
+    max-width: 1024px;
+}
 
 /**Community Page**/
 .community {
@@ -268,17 +282,25 @@ footer img {
         width: 95%;
     }
     /*About*/
-    .about td, .about tr {
-        display: flex; 
+    section .container .about {
+        display: flex;
         flex-direction: column;
         align-items: center;  
-        text-align: center;
         padding: 10px;
     }
-    .about td img, .about tr img {
-        width: 100px;
+    .container .about p{
+        text-align: center;
     }
-    .about p {      /*careers*/
+    .container .about div{
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .container .about img {
+        width: 25%;
+        height: auto;
+    }
+    .about .career p {      /*careers*/
         text-align: center;
     }
     /*Community*/
