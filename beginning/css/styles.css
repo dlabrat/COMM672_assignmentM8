@@ -110,6 +110,7 @@ body.home {
     padding: 20px;
     flex: auto;
     width: 33%;
+    /* change to fit */
 }
 .testimonials {
     background-color: #222e50;
@@ -224,24 +225,76 @@ footer img {
     width: 35px;
 }
 @media (max-width: 768px) {
-    .event-block.featured  {
-        grid-column: auto;
-        grid-template-columns: 1fr;
+    .feature-container  {
+        flex-direction: column;
+        align-items: center;
         width: 90%;
         margin: 0 auto;
         padding: 20px;
         position: relative;
     }
-    /* section .team-container, section .testimonial-container */
-}
-
-/* @media (min-width:1024px) { //gets big 
-    .team-container {
-         
+    .feature-block {
+        width: 95%;
     }
-} */
-@media (max-width:1024px) {
+    section .testimonial-container {
+        flex-direction: column;
+        align-items: center;
+        align-items: center;
+
+    }
+    section .team-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;                   
+        align-items: center;
+        padding: 15px;    
+        margin: auto;
+        width: 95%;
+    }
+    .team-block {
+        justify-content: center; 
+        gap: 15px; 
+    }
+    section .testimonial-block {
+        width: 95%;
+    }
+    /*About*/
+    .about td, .about tr {
+        display: flex; 
+        flex-direction: column;
+        align-items: center;  
+        text-align: center;
+        padding: 10px;
+    }
+    .about td img, .about tr img {
+        width: 100px;
+    }
+    .about p {      /*careers*/
+        text-align: center;
+    }
+    /*Community*/
+    .community {
+        display: flex;
+        flex-direction: column;
+    }
+    .community .featured {
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+/*tablet*/
+@media (max-width: 1024px) and (min-width: 768px) {
+    .community {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(2, 1fr);
+        margin-bottom: 30px;
+        max-width: 1000px;
+        }
+}
+@media (max-width: 1024px) {
     header .container{
         display: none;
     }
 }
+
